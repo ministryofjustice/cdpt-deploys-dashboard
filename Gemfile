@@ -31,5 +31,5 @@ end
 group :test do
   gem "capybara"
   gem "selenium-webdriver", ">= 4.44.0"
-  gem "webmock"
+  gem "webmock", ">= 3.26.3"
 end
