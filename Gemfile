@@ -19,7 +19,7 @@ gem "solid_queue", ">= 1.7.1"
 
 group :development, :test do
   gem "brakeman", require: false
-  gem "debug", platforms: %i[mri windows], require: "debug/prelude"
+  gem "debug", ">= 1.11.2", platforms: %i[mri windows], require: "debug/prelude"
   gem "rspec-rails", ">= 8.0.5"
   gem "rubocop-govuk", ">= 5.2.1", require: false
 end
